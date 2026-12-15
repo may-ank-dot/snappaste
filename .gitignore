@@ -31,4 +31,62 @@ build/
 
 ### VS Code ###
 .vscode/
-./src/main/resources/application.properties
+./src/main/resources/application.propertiesMaven Build Artifacts
+
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+!/.mvn/wrapper/maven-wrapper.jar
+
+Java & Logs
+
+*.class
+*.jar
+*.war
+.ear
+.log
+hs_err_pid
+replay_pid
+
+Local Database & Environment Secrets
+
+*.mv.db
+.trace.db
+.env
+.env.
+application-local.properties
+application-secret.properties
+
+IntelliJ IDEA
+
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+Eclipse & NetBeans
+
+.classpath
+.project
+.settings/
+.metadata
+bin/
+nbproject/private/
+
+VS Code
+
+.vscode/
+
+macOS & OS Files
+
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
