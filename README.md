@@ -1,10 +1,5 @@
 S# SnapPaste — Expiring Code & Confidential Note Vault
 
-![Java CI](https://github.com)
-![Java](https://shields.io)
-![Spring Boot](https://shields.io)
-![MySQL](https://shields.io)
-![Docker](https://shields.io)
 
 A full-stack Java web application for creating, encrypting, sharing, and auto-destructing confidential code snippets and text notes. Built with **Java 21**, **Spring Boot 3**, **Spring Security**, and **MySQL**, paired with a Dark Glassmorphism UI and client-side syntax highlighting.
 
